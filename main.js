@@ -42,7 +42,7 @@ scaleLink.classList.toggle("is-groot")
 }
 
 
-//stap 1: querySelector - naam geven en event selecterb
+//stap 1: querySelector - naam geven en event selecteren
 let clickAnimatie = document.querySelector("a[href='#and']")
 
 //stap 2: addEventListener event koppelen
@@ -54,3 +54,16 @@ clickAnimatie.classList.toggle("is-translated")
 
 }
 
+//stap 1: querySelector - naam geven en event selecteren
+let doubleClick = document.querySelector("a[href='#development']")
+
+//stap 2: addEventListener event koppelen
+doubleClick.addEventListener ("dblclick", shakeAnimation)
+
+//stap 3: (callback function) classList (.toggle()), add (), etc.) - feedbacl (alert)
+function shakeAnimation(){
+  doubleClick.classList.toggle("is-shaken")
+  
+}
+
+//stap 1: querySelector - naam geven en event selectern

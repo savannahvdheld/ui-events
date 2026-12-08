@@ -114,117 +114,70 @@ background-color: pink;
 }
 
 
-
-
-
-
-
-
-
-
 a[href="#development"]{
-  @keyframes{
-    0%{
+position:relative;
+z-index: 1;
+transition: 0.5s;
 
-    }
+}
 
-    100%{
-      
-    }
+a[href="#development"].is-shaken{
+  animation-name: --shaken;
+  animation-duration:.2s;
+  animation-iteration-count:infinite;
+  animation-timing-function:ease-in-out;
+}
+
+@keyframes --shaken{
+  0%{
+    translate: -0.2em;
+  }
+
+  50%{
+    translate: 1em;
+  }
+  100%{
+    translate: 0.2em;
   }
 }
 
-a[href="#sprint-5"]{
-  @keyframes{
-    0%{
 
-    }
 
-    100%{
-      
-    }
-  }
-}
-a[href="#fix"]{
-  @keyframes{
-    0%{
 
-    }
 
-    100%{
-      
-    }
-  }
-}
 
-a[href="#the"]{
-  @keyframes{
-    0%{
 
-    }
 
-    100%{
-      
-    }
-  }
-}
+/* a[href="#sprint-5"]{
 
-a[href="#flow"]{
-  @keyframes{
-    0%{
+} */
 
-    }
 
-    100%{
-      
-    }
-  }
-}
+/* a[href="#fix"]{
 
+} */
+
+
+/* a[href="#the"]{
+
+} */
+
+/* a[href="#flow"]{
+
+} */
+/* 
 a[href="#user"]{
-  @keyframes{
-    0%{
 
-    }
+} */
 
-    100%{
-      
-    }
-  }
-}
+/* a[href="#interface"]{
 
-a[href="#interface"]{
-  @keyframes{
-    0%{
+} */
 
-    }
+/* a[href="#events"]{
 
-    100%{
-      
-    }
-  }
-}
+} */
 
-a[href="#events"]{
-  @keyframes{
-    0%{
+/* a[href="#interaction"]{
 
-    }
-
-    100%{
-      
-    }
-  }
-}
-
-a[href="#interaction"]{
-  @keyframes{
-    0%{
-
-    }
-
-    100%{
-      
-    }
-  }
-}
+} */
