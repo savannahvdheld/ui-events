@@ -142,15 +142,32 @@ a[href="#development"].is-shaken{
 }
 
 
+a[href="#sprint-5"]{
+position:relative;
+z-index: 1;
+transition: 0.5s;
+}
 
+a[href="#sprint-5"].is-animated{
+  /* animatie wordt roze! */
+background-color: pink;
 
+/* Hierdoor heeft de code een identiteit en weet de animatie wat die moet doen */
+animation-name: --animated;
+animation-duration: 2s;
+animation-timing-function: ease-in-out;
 
+}
+/* dit is de animatie zelf */
 
-
-
-/* a[href="#sprint-5"]{
-
-} */
+  @keyframes --animated {
+    0%{
+      transform: rotate(-1turn)
+    }
+    100%{
+      transform: rotate(1turn)
+    }
+  }
 
 
 /* a[href="#fix"]{

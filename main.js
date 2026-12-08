@@ -46,6 +46,7 @@ scaleLink.classList.toggle("is-groot")
 let clickAnimatie = document.querySelector("a[href='#and']")
 
 //stap 2: addEventListener event koppelen
+// click wordt gebruikt voor een enkel click event
 clickAnimatie.addEventListener ("click", clickTranslate)
 
 //stap 3: (callback function) classList (.toggle(), .add (), etc.) - feedback (alert)
@@ -58,12 +59,22 @@ clickAnimatie.classList.toggle("is-translated")
 let doubleClick = document.querySelector("a[href='#development']")
 
 //stap 2: addEventListener event koppelen
+//dblclick moet altijd gebruikt worden voor een dubbele click animatie
 doubleClick.addEventListener ("dblclick", shakeAnimation)
 
-//stap 3: (callback function) classList (.toggle()), add (), etc.) - feedbacl (alert)
+//stap 3: (callback function) classList (.toggle()), add (), etc.) - feedback (alert)
 function shakeAnimation(){
   doubleClick.classList.toggle("is-shaken")
   
 }
 
 //stap 1: querySelector - naam geven en event selectern
+let colorAnimation = document.querySelector ("a[href='#sprint-5']")
+
+//stap 2: addEventListener event koppelen
+colorAnimation.addEventListener ("click", spinningColor)
+
+// stap 3: (callback function) classList (.toggle()), add (), etc.) - feedback (alert)
+function spinningColor(){
+colorAnimation.classList.toggle("is-animated")
+}
