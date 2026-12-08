@@ -42,3 +42,15 @@ scaleLink.classList.toggle("is-groot")
 }
 
 
+//stap 1: querySelector - naam geven en event selecterb
+let clickAnimatie = document.querySelector("a[href='#and']")
+
+//stap 2: addEventListener event koppelen
+clickAnimatie.addEventListener ("click", clickTranslate)
+
+//stap 3: (callback function) classList (.toggle(), .add (), etc.) - feedback (alert)
+function clickTranslate(){
+clickAnimatie.classList.toggle("is-translated")
+
+}
+

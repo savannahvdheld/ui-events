@@ -99,32 +99,28 @@ a[href="#frontend"].is-groot {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 a[href="#and"] {
+  transition:1s;
+  position:relative;
+  z-index:1;
 
-
-  
-  @keyframes{
-    0%{
-
-    }
-
-    100%{
-      
-    }
-  }
 }
+
+a[href="#and"].is-translated {
+
+translate: 1em;
+background-color: pink;
+
+}
+
+
+
+
+
+
+
+
+
 
 a[href="#development"]{
   @keyframes{
