@@ -25,11 +25,12 @@ designLink.addEventListener('animationend', jumpHandler)
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
-// Stap 1: querySelector
-// let scaleLink = document.querySelector... - stap 1 - naam geven en event selecteren
+// Stap 1: querySelector - naam geven en event selecteren
+// let scaleLink = document.querySelector... 
+
 let scaleLink = document.querySelector ('a[href="#frontend"]')
 
-// Stap 2: addEventListener - stap 2 - event koppelen
+// Stap 2: addEventListener event koppelen
 // scaleLink.addEventListener...
 
 scaleLink.addEventListener('scale', function(){
@@ -41,7 +42,7 @@ knopButton.addEventListener('click', function() {
 
 
 });
-// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.) -stap 3 - feedback (alert)
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.) - feedback (alert)
 // scaleLink.classList.toggle...
 
 

@@ -86,6 +86,35 @@ a[href="#design"] {
 /* Hieronder komen jouw animaties en stijlen */
 
 a[href="#frontend"] {
+@keyframes {
+  0%{
+    transform: 0 0;
+    scale: 0;
+  }
+  
+  100%{
+    transform: 0 0;
+    scale: 1;
+  }
+  
+}
+}
+a[href="#and"] {
+
+}
+
+a[href="#development"]{
+
+}
+
+a[href="#sprint-5"]{
+
+}
+a[href="#fix"]{
+
+}
+
+a[href="#the"]{
 
 }
 
@@ -99,4 +128,20 @@ a[href="#flow"]{
       
     }
   }
+}
+
+a[href="#user"]{
+
+}
+
+a[href="#interface"]{
+
+}
+
+a[href="#events"]{
+
+}
+
+a[href="#interaction"]{
+  
 }
