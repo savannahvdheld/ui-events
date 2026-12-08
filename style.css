@@ -86,36 +86,91 @@ a[href="#design"] {
 /* Hieronder komen jouw animaties en stijlen */
 
 a[href="#frontend"] {
-@keyframes {
-  0%{
-    transform: 0 0;
-    scale: 0;
-  }
-  
-  100%{
-    transform: 0 0;
-    scale: 1;
-  }
-  
+transition: 1s;
+
+position:relative;
+z-index: 1;
+
 }
+
+a[href="#frontend"].is-groot {
+  scale:2;
+  background: pink;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 a[href="#and"] {
 
+
+  
+  @keyframes{
+    0%{
+
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#development"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#sprint-5"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 a[href="#fix"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#the"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#flow"]{
@@ -131,17 +186,49 @@ a[href="#flow"]{
 }
 
 a[href="#user"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#interface"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#events"]{
+  @keyframes{
+    0%{
 
+    }
+
+    100%{
+      
+    }
+  }
 }
 
 a[href="#interaction"]{
-  
+  @keyframes{
+    0%{
+
+    }
+
+    100%{
+      
+    }
+  }
 }
