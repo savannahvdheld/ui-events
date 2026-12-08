@@ -25,6 +25,8 @@ designLink.addEventListener('animationend', jumpHandler)
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
+// Frontend - element wordt groter met één klik
+
 // Stap 1: querySelector - naam geven en event selecteren
 // let scaleLink = document.querySelector... 
 let scaleLink = document.querySelector("a[href='#frontend']")
@@ -41,7 +43,7 @@ scaleLink.classList.toggle("is-groot")
 
 }
 
-
+// &/and - animatie/translate waar het element veranderd van plek
 //stap 1: querySelector - naam geven en event selecteren
 let clickAnimatie = document.querySelector("a[href='#and']")
 
@@ -55,6 +57,7 @@ clickAnimatie.classList.toggle("is-translated")
 
 }
 
+// Development - Dubbele klik animatie
 //stap 1: querySelector - naam geven en event selecteren
 let doubleClick = document.querySelector("a[href='#development']")
 
@@ -68,7 +71,8 @@ function shakeAnimation(){
   
 }
 
-//stap 1: querySelector - naam geven en event selectern
+// Sprint 5 - Kleuren spinning animatie
+//stap 1: querySelector - naam geven en event selecteren
 let colorAnimation = document.querySelector ("a[href='#sprint-5']")
 
 //stap 2: addEventListener event koppelen
@@ -78,3 +82,17 @@ colorAnimation.addEventListener ("click", spinningColor)
 function spinningColor(){
 colorAnimation.classList.toggle("is-animated")
 }
+
+//Fix - Veranderd de tekst
+//stap 1: querySelector - naam geven en event selecteren
+let  fixLink = document.querySelector ("a[href='#fix']")
+
+//stap 2: addEventListener event koppelen
+fixLink.addEventListener ("click", veranderTekst )
+
+//stap 3: (callback function) classList (.toggle(), add (), etc.) - feedback (alert)
+function veranderTekst(){
+  fixLink.textContent = ('poep')
+}
+
+//Fix - Veranderd de tekst
