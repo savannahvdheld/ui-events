@@ -151,16 +151,43 @@ transition: 0.5s;
 a[href="#sprint-5"].is-animated{
   /* animatie wordt roze! */
 background-color: pink;
+/* Hierdoor heeft de code een identiteit en weet de animatie wat die moet doen */
+animation-name: --rotated;
+animation-duration: 2s;
+animation-timing-function: ease-in-out;
+
+
+  @keyframes --rotated {
+    0%{
+      transform: rotate(-1turn)
+    }
+    100%{
+      transform: rotate(1turn)
+    }
+}
+}
+
+/* Fix is gedaan met Javascript en HTML */
+
+a[href="#the"]{
+position:relative;
+z-index: 1;
+transition: 0.5s;
+}
+
+a[href="the"].is-rotating{
+ /* animatie wordt roze! */
+background-color: pink;
 
 /* Hierdoor heeft de code een identiteit en weet de animatie wat die moet doen */
-animation-name: --animated;
+animation-name: --rotated;
 animation-duration: 2s;
 animation-timing-function: ease-in-out;
 
 }
 /* dit is de animatie zelf */
 
-  @keyframes --animated {
+  @keyframes --rotated {
     0%{
       transform: rotate(-1turn)
     }
@@ -172,17 +199,29 @@ animation-timing-function: ease-in-out;
 
 
 
-/* a[href="#the"]{
+a[href="#flow"].is-flipping{
 
-} */
+  animation-name:--flipping-animation;
+  animation-duration:2s;
+	animation-timing-function:linear;
+}
 
-/* a[href="#flow"]{
+@keyframes --flipping-animation {
 
-} */
-/* 
+  0% {
+    rotate:x 0turn;
+  }
+	100% {
+    rotate:x 1turn;
+    
+
+  }
+}
+
+
 a[href="#user"]{
 
-} */
+} 
 
 /* a[href="#interface"]{
 

@@ -92,7 +92,38 @@ fixLink.addEventListener ("click", veranderTekst )
 
 //stap 3: (callback function) classList (.toggle(), add (), etc.) - feedback (alert)
 function veranderTekst(){
-  fixLink.textContent = ('poep')
+  fixLink.textContent = ('tadaa!')
 }
 
-//Fix - Veranderd de tekst
+//Mouse - Animatie die "the" rond laat draaien als je erover hovered met je muis
+
+//stap 1: querySelector - naam geven en event selecteren
+let mouseRotate = document.querySelector ("a[href='#the']")
+
+//stap 2: addEventListener event koppelen
+mouseRotate.addEventListener ("click", rotateAnimation)
+
+//stap 3: (callback function) classList (.toggle(), add(), etc.) - feedback (alert/console.log)
+function rotateAnimation(){
+  mouseRotate.classList.toggle("is-rotating")
+  console.log('halloo ik draai')
+}
+
+// Flip button
+
+//stap 1: querySelector
+let flipButton = document.querySelector("a[href='#flow']")
+
+//stap 2: adEventListener - Event koppelen
+flipButton.addEventListener ("click", toggleFlipper )
+//stap 3: (callback function) classList (.toggle(), add(), etc.) - feedback (alert/console.log)
+function toggleFlipper(){
+  flipButton.classList.toggle("is-flipping")
+  // console.log('hij werkt!')
+}
+
+//stap 1: querySelector - naam geven en selecteren
+let letterKleur = document.querySelector("a[href='#user']")
+
+//stap 2: adEventListener - Event koppelen
+letterKleur.addEventListener
