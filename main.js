@@ -126,4 +126,7 @@ function toggleFlipper(){
 let letterKleur = document.querySelector("a[href='#user']")
 
 //stap 2: adEventListener - Event koppelen
-letterKleur.addEventListener
+letterKleur.addEventListener ("event.key", 
+
+  //
+)
