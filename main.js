@@ -121,12 +121,17 @@ function toggleFlipper(){
   flipButton.classList.toggle("is-flipping")
   // console.log('hij werkt!')
 }
+//9. user button
 
 //stap 1: querySelector - naam geven en selecteren
 let letterKleur = document.querySelector("a[href='#user']")
 
 //stap 2: adEventListener - Event koppelen
-letterKleur.addEventListener ("event.key", 
+document.addEventListener ("keyup", function (event){
+letterKleur.classList.remove("user-h", "user-a", "user-b", "user-c", "user-o")
 
-  //
-)
+//stap 3
+let letter = event.key.toLowerCase()
+
+letterKleur.classList.add("user-" + letter)
+})

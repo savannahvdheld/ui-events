@@ -218,11 +218,27 @@ a[href="#flow"].is-flipping{
   }
 }
 
+/* 9 - User button - kleur tekst veranderd wanneer je a,b,c,o of h intyped */
 
-a[href="#user"]{
+  .user-a{
+  color: green;
+  }
 
-} 
+  .user-b{
+  color: purple;
+  }
 
+  .user-c{
+  color: blue;
+  }
+
+  .user-o{
+  color: red;
+  }
+  .user-h{
+    color: pink;
+  }
+  
 /* a[href="#interface"]{
 
 } */
