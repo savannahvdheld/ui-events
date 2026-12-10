@@ -212,8 +212,7 @@ a[href="#flow"].is-flipping{
     rotate:x 0turn;
   }
 	100% {
-    rotate:x 1turn;
-    
+    rotate:x 1turn;  
 
   }
 }
@@ -238,7 +237,7 @@ a[href="#flow"].is-flipping{
   .user-h{
     color: pink;
   }
-  
+
 /* a[href="#interface"]{
 
 } */

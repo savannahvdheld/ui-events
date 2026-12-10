@@ -1,6 +1,6 @@
 /* De eerste interactie is al voor jullie uitgewerkt
    Als je op het 2e linkje klikt (Design), springt deze omhoog */
-
+// 2.Design - jump animation
 // Stap 1: selecteer het Design linkje, en sla deze op in een variabele
 let designLink = document.querySelector('a[href="#design"]')
 
@@ -25,7 +25,7 @@ designLink.addEventListener('animationend', jumpHandler)
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
-// Frontend - element wordt groter met één klik
+// 1. Frontend - element wordt groter met één klik
 
 // Stap 1: querySelector - naam geven en event selecteren
 // let scaleLink = document.querySelector... 
@@ -43,7 +43,7 @@ scaleLink.classList.toggle("is-groot")
 
 }
 
-// &/and - animatie/translate waar het element veranderd van plek
+// 3. &/and - animatie/translate waar het element veranderd van plek
 //stap 1: querySelector - naam geven en event selecteren
 let clickAnimatie = document.querySelector("a[href='#and']")
 
@@ -57,7 +57,7 @@ clickAnimatie.classList.toggle("is-translated")
 
 }
 
-// Development - Dubbele klik animatie
+// 4. Development - Dubbele klik animatie
 //stap 1: querySelector - naam geven en event selecteren
 let doubleClick = document.querySelector("a[href='#development']")
 
@@ -71,7 +71,7 @@ function shakeAnimation(){
   
 }
 
-// Sprint 5 - Kleuren spinning animatie
+// 5. Sprint 5 - Kleuren spinning animatie
 //stap 1: querySelector - naam geven en event selecteren
 let colorAnimation = document.querySelector ("a[href='#sprint-5']")
 
@@ -83,7 +83,7 @@ function spinningColor(){
 colorAnimation.classList.toggle("is-animated")
 }
 
-//Fix - Veranderd de tekst
+//6.Fix - Veranderd de tekst
 //stap 1: querySelector - naam geven en event selecteren
 let  fixLink = document.querySelector ("a[href='#fix']")
 
@@ -95,7 +95,7 @@ function veranderTekst(){
   fixLink.textContent = ('tadaa!')
 }
 
-//Mouse - Animatie die "the" rond laat draaien als je erover hovered met je muis
+//7.Mouse - Animatie die "the" rond laat draaien als je erover hovered met je muis
 
 //stap 1: querySelector - naam geven en event selecteren
 let mouseRotate = document.querySelector ("a[href='#the']")
@@ -109,7 +109,7 @@ function rotateAnimation(){
   console.log('halloo ik draai')
 }
 
-// Flip button
+//8.Flip button
 
 //stap 1: querySelector
 let flipButton = document.querySelector("a[href='#flow']")
@@ -121,7 +121,8 @@ function toggleFlipper(){
   flipButton.classList.toggle("is-flipping")
   // console.log('hij werkt!')
 }
-//9. user button
+
+//9. User button - Bij het klikken van de letters: a,b,c,o en h, veranderd de kleur. Styling code hiervan staat in CSS op regel 221
 
 //stap 1: querySelector - naam geven en selecteren
 let letterKleur = document.querySelector("a[href='#user']")
@@ -130,8 +131,23 @@ let letterKleur = document.querySelector("a[href='#user']")
 document.addEventListener ("keyup", function (event){
 letterKleur.classList.remove("user-h", "user-a", "user-b", "user-c", "user-o")
 
-//stap 3
+//stap 3: event veranderd van kleur
 let letter = event.key.toLowerCase()
 
 letterKleur.classList.add("user-" + letter)
 })
+
+
+
+
+
+
+
+//10. Interface - Keydown, blaast element op als een ballon
+
+//stap 1: querySelector - naam geven en selecteren
+let 
+
+//stap 2: adEventListener - Event koppelen
+
+//stap 3:
